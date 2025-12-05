@@ -1,6 +1,6 @@
-# RizeOS - Professional Job Networking Platform
+# JobHub - Professional Job Networking Platform
 
-RizeOS is a comprehensive MERN-stack professional networking and job marketplace platform with AI-powered matching, real-time messaging, blockchain integration, and social features. Built for modern job seekers and employers with enterprise-level features including notifications, posts with images, profile management, and advanced job filtering.
+JobHub is a comprehensive MERN-stack professional networking and job marketplace platform with AI-powered matching, real-time messaging, blockchain integration, and social features. Built for modern job seekers and employers with enterprise-level features including notifications, posts with images, profile management, and advanced job filtering.
 
 ## 🚀 Contents
 - [Overview and Tech Stack](#overview-and-tech-stack)
