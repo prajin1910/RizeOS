@@ -153,10 +153,10 @@ REACT_APP_PLATFORM_FEE_ETH=0.001
 
 ## 📦 Installation and Running
 
-### Prerequisites
+### Prerequisites    
 - Node.js (v16 or higher)
 - MongoDB (local or Atlas)
-- npm or yarn
+- npm or yarn    
 
 ### Backend Setup
 ```bash
@@ -168,7 +168,7 @@ npm install
 # Start backend server
 npm start
 # Server runs on http://localhost:5000
-```
+```    
 
 ### Frontend Setup
 ```bash
@@ -182,7 +182,7 @@ npm start
 # Application runs on http://localhost:3000
 ```
 
-### Access the Application
+### Access the Application    
 - Frontend: http://localhost:3000
 - Backend API: http://localhost:5000/api
 
@@ -196,11 +196,11 @@ RizeOS/
 │   │   ├── Job.js               # Job schema with applicants, views, status
 │   │   ├── Post.js              # Post schema with images, likes, comments
 │   │   ├── Notification.js      # Notification schema (8 types)
-│   │   ├── Message.js           # Message schema for chat
+│   │   ├── Message.js           # Message schema for chat    
 │   │   └── Connection.js        # Connection request schema
 │   ├── routes/
 │   │   ├── users.js             # User CRUD, profile, connections, wallet
-│   │   ├── auth.js              # Register, login, JWT refresh
+│   │   ├── auth.js              # Register, login, JWT refresh   
 │   │   ├── jobs.js              # Job CRUD, apply, filters, close job
 │   │   ├── posts.js             # Post CRUD, like, comment with notifications
 │   │   ├── notifications.js     # Notification CRUD, mark read/unread
@@ -211,7 +211,7 @@ RizeOS/
 │   ├── server.js                # Express app setup, routes, MongoDB connection
 │   └── package.json
 ├── frontend/
-│   ├── public/
+│   ├── public/  
 │   ├── src/
 │   │   ├── components/
 │   │   │   ├── Navbar.js        # Navigation with search, notifications, theme toggle
@@ -226,7 +226,7 @@ RizeOS/
 │   │   │   ├── Login.js         # Login page
 │   │   │   ├── Register.js      # Registration page
 │   │   │   ├── Dashboard.js     # User dashboard with stats, posted jobs
-│   │   │   ├── Profile.js       # User profile with edit, posts section
+│   │   │   ├── Profile.js       # User profile with edit, posts section  
 │   │   │   ├── PublicProfile.js # Other user's profile view
 │   │   │   ├── UserPosts.js     # Full user posts page
 │   │   │   ├── Jobs.js          # Job listing with filters, match badges
@@ -240,7 +240,7 @@ RizeOS/
 │   │   ├── utils/
 │   │   │   └── api.js           # Axios instance and API methods
 │   │   ├── App.js               # Main app with routes, lazy loading, theme
-│   │   └── index.js             # React entry point
+│   │   └── index.js             # React entry point  
 │   ├── tailwind.config.js       # Tailwind with dark mode
 │   └── package.json
 └── README.md
@@ -252,7 +252,7 @@ RizeOS/
 ```
 POST /api/auth/register    - Register new user
 POST /api/auth/login       - Login and get JWT token
-GET  /api/auth/me          - Get current user (protected)
+GET  /api/auth/me          - Get current user (protected)   
 ```
 
 ### User Management
@@ -265,7 +265,7 @@ POST   /api/users/connect/:userId    - Send connection request
 PUT    /api/users/connection/:requestId - Accept/decline connection
 GET    /api/users/connections        - Get user connections
 GET    /api/users/suggestions        - Get connection suggestions
-POST   /api/users/search             - Search users
+POST   /api/users/search             - Search users   
 POST   /api/users/upload-resume      - Upload and parse resume
 ```
 
